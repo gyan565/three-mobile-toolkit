@@ -1,0 +1,10 @@
+{
+  "name": "three-mobile-toolkit",
+  "version": "1.0.0",
+  "description": "Mobile controls for Three.js games: virtual joystick, touch camera, action buttons and an FPS-based performance monitor. No build step, works from file://.",
+  "main": "src/index.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["threejs", "three.js", "mobile", "joystick", "touch", "game", "controls"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
